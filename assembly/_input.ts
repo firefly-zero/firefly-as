@@ -18,18 +18,16 @@ export class Buttons {
   e: boolean;
   w: boolean;
   n: boolean;
-  menu: boolean;
 
   constructor(raw: u32) {
     this.s = hasBitSet(raw, 0);
     this.e = hasBitSet(raw, 1);
     this.w = hasBitSet(raw, 2);
     this.n = hasBitSet(raw, 3);
-    this.menu = hasBitSet(raw, 4);
   }
 
   anyPressed(): boolean {
-    return this.s || this.e || this.w || this.n || this.menu;
+    return this.s || this.e || this.w || this.n;
   }
 }
 
