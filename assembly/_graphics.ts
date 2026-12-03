@@ -251,6 +251,24 @@ export function setColor(c: Color, v: RGB): void {
   B.set_color(c, v.r, v.g, v.b);
 }
 
+/** Replace a color on the screen/canvas with another color.
+ *
+ * Only affects pixels currently present on the screen.
+ * Does not affect future drawing operations or the color palette.
+ */
+export function replaceColor(c1: Color, c2: Color): void {
+  B.replace_color(c1, c2);
+}
+
+/** Swap two colors on the screen/canvas.
+ *
+ * Only affects pixels currently present on the screen.
+ * Does not affect future drawing operations or the color palette.
+ */
+export function swapColors(c1: Color, c2: Color): void {
+  B.swap_colors(c1, c2);
+}
+
 /** Set a single point (1 pixel if scaling is 1) on the frame. */
 export function drawPoint(p: Point, c: Color): void {
   B.draw_point(p.x, p.y, c);

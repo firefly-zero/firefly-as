@@ -17,6 +17,14 @@ export declare function flip_y(): void
 export declare function set_color(index: i32, r: i32, g: i32, b: i32): void
 
 // @ts-ignore: decorator
+@external("graphics", "replace_color")
+export declare function replace_color(c1: i32, c2: i32): void
+
+// @ts-ignore: decorator
+@external("graphics", "swap_colors")
+export declare function swap_colors(c1: i32, c2: i32): void
+
+// @ts-ignore: decorator
 @external("graphics", "draw_point")
 export declare function draw_point(x: i32, y: i32, color: i32): void
 
